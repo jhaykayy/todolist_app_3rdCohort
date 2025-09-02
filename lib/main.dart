@@ -52,7 +52,8 @@ class _ToDoScreenState extends State<ToDoScreen> {
             child: TextField(
               controller: controller,
               decoration: InputDecoration(
-                hintText: "Enter task",
+                labelText: 'Enter Task',
+                border: OutlineInputBorder(),
                 suffixIcon: IconButton(
                   icon: const Icon(Icons.add),
                   onPressed: addTask,
